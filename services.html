@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pontso</title>
+</head>
+<body>
+ 
+  <header class="header">
+    <div class="logo">Mrs Motai</div>
+    <img src="myself.jpg">
+    <nav class="nav" id="nav-menu">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contactUs.html">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="menu-toggle" id="menu-toggle">&#9776;</button>
+  </header>
+
+  <script>
+    const toggleBtn = document.getElementById('menu-toggle');
+    const navMenu = document.getElementById('nav-menu');
+
+    toggleBtn.addEventListener('click', () => {
+      navMenu.classList.toggle('active');
+    });
+  </script>
+  <section class="services">
+  <h2>Services</h2>
+  <p>
+    As a passionate IT student, I offer a range of beginner-level tech services that reflect my growing expertise and enthusiasm for digital solutions. Whether you're a small business, a fellow student, or someone looking to improve your online presence, I'm here to help.
+  </p>
+  <ul class="service-list">
+    <li><strong>Web Design:</strong> Creating clean, responsive websites using HTML, CSS, and basic JavaScript.</li>
+    <li><strong>Basic Programming:</strong> Writing simple programs and scripts in languages like Python and Java.</li>
+    <li><strong>IT Support:</strong> Assisting with software installation, troubleshooting, and system setup.</li>
+    <li><strong>Document Formatting:</strong> Designing professional reports, presentations, and resumes using Microsoft Office tools.</li>
+    <li><strong>Digital Literacy Training:</strong> Helping others learn how to use computers, apps, and online tools effectively.</li>
+  </ul>
+</section>
+
+</body>
+</html>

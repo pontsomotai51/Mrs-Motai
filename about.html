@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pontso</title>
+</head>
+<body>
+  <header class="header">
+    <div class="logo">Mrs Motai</div>
+    <img src="myself.jpg">
+    <nav class="nav" id="nav-menu">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contactUs.html">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="menu-toggle" id="menu-toggle">&#9776;</button>
+  </header>
+
+  <script>
+    const toggleBtn = document.getElementById('menu-toggle');
+    const navMenu = document.getElementById('nav-menu');
+
+    toggleBtn.addEventListener('click', () => {
+      navMenu.classList.toggle('active');
+    });
+  </script>
+  <section class="about">
+  <h2>About Me</h2>
+  <p class="container">
+    Hello! I'm an enthusiastic Information Technology student currently pursuing my BSc in IT at Limkokwing University of Creative Technology (LUCT). As a first-year student, I'm passionate about exploring the dynamic world of technology and its impact on everyday life.
+  </p>
+  <p class="container">
+    My academic journey has introduced me to a variety of modules including programming, web design, algebra, and business communication. I enjoy solving problems, building creative digital solutions, and learning how systems work behind the scenes.
+  </p>
+  <p class="container">
+    Outside of class, I love experimenting with code, designing user-friendly websites, and staying updated with the latest tech trends. My goal is to become a versatile IT professional who can contribute to innovative projects and help shape the future of technology.
+  </p>
+</section>
+<div class="about-images">
+  <img src="limkokwing.webp" alt="IT student working on laptop" />
+  <img src="it.jpg" alt="Coding on screen" />
+  <img src="lap.jpg" alt="Team collaboration in tech" />
+</div>
+
+
+</body>
+
+</html>
